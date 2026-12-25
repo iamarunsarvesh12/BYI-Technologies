@@ -31,7 +31,7 @@ export default function AboutHeroSection() {
             <Reveal>
               <div className="flex flex-wrap items-center gap-3 text-[11px] font-bold uppercase tracking-[0.24em] text-luminous-mint">
                 <span className="h-2 w-2 rounded-full bg-acid-lime" aria-hidden="true" />
-                About BYI Technologies
+                ABOUT BYI TECHNOLOGIES
                 <span className="h-px w-10 bg-luminous-mint/50 sm:w-14" aria-hidden="true" />
               </div>
 
@@ -86,15 +86,15 @@ export default function AboutHeroSection() {
 
             <Reveal delay={0.16} className="mt-12 border-t border-white/10 pt-6">
               <div className="flex flex-wrap gap-x-6 gap-y-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-porcelain/50 sm:text-[11px]">
-                <span>Mobility Engineering</span>
+                <span className="uppercase">Mobility Engineering</span>
                 <span aria-hidden="true" className="text-luminous-mint/70">
                   /
                 </span>
-                <span>Product Development</span>
+                <span className="uppercase">Product Development</span>
                 <span aria-hidden="true" className="text-luminous-mint/70">
                   /
                 </span>
-                <span>Concept To Production</span>
+                <span className="uppercase">Concept To Production</span>
               </div>
             </Reveal>
           </div>
@@ -106,7 +106,7 @@ export default function AboutHeroSection() {
 
         <Reveal delay={0.18} className="mt-14 sm:mt-16">
           <div className="flex flex-col gap-4 border-t border-white/10 pt-6 lg:flex-row lg:items-center lg:justify-between">
-            <span className="shrink-0 text-[10px] font-bold uppercase tracking-[0.22em] text-porcelain/45">
+            <span className="shrink-0 text-[10px] font-bold uppercase tracking-[0.22em] text-porcelain/45 uppercase">
               Capability Index
             </span>
             <ul className="flex flex-wrap gap-2">
@@ -114,7 +114,7 @@ export default function AboutHeroSection() {
                 <li key={capability.title}>
                   <Link
                     to="#capabilities"
-                    className="group inline-flex items-center gap-2 rounded-full border border-white/12 bg-white/[0.04] px-4 py-2 text-xs font-semibold text-porcelain/75 transition-all duration-300 hover:-translate-y-0.5 hover:border-acid-lime/50 hover:text-acid-lime"
+                    className="group inline-flex items-center gap-2 rounded-full border border-white/12 bg-white/[0.04] px-4 py-2 text-xs font-semibold text-porcelain/75 transition-all duration-300 hover:-translate-y-0.5 hover:border-acid-lime/50 hover:text-acid-lime uppercase"
                   >
                     <span className="font-display text-[10px] text-luminous-mint/80">
                       {capability.index}

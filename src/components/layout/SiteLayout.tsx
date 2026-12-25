@@ -1,7 +1,7 @@
 import { useReducedMotion } from 'framer-motion'
 import { useEffect, type ReactNode } from 'react'
 import { useLocation } from 'react-router-dom'
-import SidebarNav from './SidebarNav'
+import TopNav from './TopNav'
 import Footer from './Footer'
 
 function ScrollManager() {
@@ -45,10 +45,10 @@ function ScrollManager() {
 
 export default function SiteLayout({ children }: { children: ReactNode }) {
   return (
-    <div className="flex min-h-screen">
+    <div className="min-h-screen bg-porcelain">
       <ScrollManager />
-      <SidebarNav />
-      <main className="flex-1 lg:ml-64 bg-porcelain">
+      <TopNav />
+      <main className="max-w-7xl mx-auto px-6 py-12">
         {children}
         <Footer />
       </main>

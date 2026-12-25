@@ -1,0 +1,152 @@
+{
+  "skills": {
+    "body-text-and-reading": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "1ba3e1bdd614e35225d404b83ee910d7b4176f33f5b9cabf2c73b8ebff63ef26",
+      "skillPath": "skills/body-text-and-reading/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "color-and-icon-fonts": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "c84e1f8feb8f4e7cc83bbf9614be1ccd1d94e732be9a7a3cc0436c0ad73af2b6",
+      "skillPath": "skills/color-and-icon-fonts/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "design-token-generation": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "bdfc18256d141054dea422495f02280dfa8d30de67c818db4541ac6801b85465",
+      "skillPath": "skills/design-token-generation/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "editorial-web-typography": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "4fc2d11ca531d567f2e2702a3f294195736eba51ef01cddae695ccaf4edbf84b",
+      "skillPath": "skills/editorial-web-typography/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "font-loading-and-performance": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "4b00960c0eaf81f17f143a247e95574d40c0f933294271979bcd6c8e531d7dd0",
+      "skillPath": "skills/font-loading-and-performance/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "hierarchy-and-scale": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "e7da52e29538272bf99894a7c42ead82abf9b975284dc0e3ca93226e8ddbe2ca",
+      "skillPath": "skills/hierarchy-and-scale/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "international-typography": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "065140b01b4e503302af6f078777025ec2dfc1debced5c35f29527e3183247f0",
+      "skillPath": "skills/international-typography/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "microtypography": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "6960cc5c3802299cb20b2d0b85c1455cb9541bccd901cc4c3bb2f7f0145fcdec",
+      "skillPath": "skills/microtypography/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "motion-typography": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "d5bd683a315a369b208520f5532fe966fd96f8105606b14c859cd0258b0d2741",
+      "skillPath": "skills/motion-typography/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "responsive-typography": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "1d3ca1dca29872c97188c1c619a351302e559d1ec82a12d1c5d3f2b6f7033380",
+      "skillPath": "skills/responsive-typography/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "type": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "4d1985df267e8955ac99424834d65ff02c17f5071472553391fe46af973717d6",
+      "skillPath": "skills/type/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "type-foundations": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "158d0d4fe78aadd1609309f466895029b2de94d43e2efdc96bf9d391997247a5",
+      "skillPath": "skills/type-foundations/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "typeface-anatomy": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "aad014bcc9face4b84ca22a411625bb3107a822aafd055839652c4155da446a8",
+      "skillPath": "skills/typeface-anatomy/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "typeface-pairing": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "bc342af4fa6d98859f7a7cc4d89e3ec0569118973c6265436c561078d1200696",
+      "skillPath": "skills/typeface-pairing/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "typeface-selection": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "edfb863f429366cb24e77a40c241fc124bd7b35552596c253f2434aa2139f5c0",
+      "skillPath": "skills/typeface-selection/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "typography-accessibility": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "3eae1f6e75d1708256ed253543ca75e0668816af5956bc8777440e8daf866b44",
+      "skillPath": "skills/typography-accessibility/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "typography-audit": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "cd2a8fad481b13b0c43aaff457bf0a889fb9bbd18eb35e658a6c6ca8ec37646c",
+      "skillPath": "skills/typography-audit/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "typography-critique": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "79bea124c3bba284bd21f65b7a91fc23da489650f51423dad4c2c01b1422fa59",
+      "skillPath": "skills/typography-critique/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "typography-layout-systems": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "42ea9534526cc9a659ae9dea3f8cbdae0ef6fbd9390e2bba77ea78a1a5f80656",
+      "skillPath": "skills/typography-layout-systems/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "ui-component-typography": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "bcdfdd15f9271d9e35fd50ff73775dd03788e72a2e581005e092be724740d7b5",
+      "skillPath": "skills/ui-component-typography/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "variable-fonts": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "ae15d6596138d27ef8a01ad839a84a614eff94f29f1c11c7d95a93ee0c51ef11",
+      "skillPath": "skills/variable-fonts/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

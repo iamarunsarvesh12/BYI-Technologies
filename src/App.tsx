@@ -1,4 +1,4 @@
-import { lazy, Suspense } from 'react'
+import { lazy, Suspense, useState } from 'react'
 import { Route, Routes } from 'react-router-dom'
 import SiteLayout from './components/layout/SiteLayout'
 import AboutSection from './components/sections/AboutSection'
@@ -8,6 +8,7 @@ import Hero from './components/sections/Hero'
 import IndustriesSection from './components/sections/IndustriesSection'
 import ProcessSection from './components/sections/ProcessSection'
 import WhyByiSection from './components/sections/WhyByiSection'
+import IntroOverlay from './components/intro/IntroOverlay'
 
 const AboutPage = lazy(() => import('./pages/AboutPage'))
 const ServicesPage = lazy(() => import('./pages/ServicesPage'))
@@ -49,82 +50,97 @@ function RouteFallback() {
 }
 
 export default function App() {
+  const [showIntro, setShowIntro] = useState(() => {
+    const params = new URLSearchParams(window.location.search)
+    const introSeen = sessionStorage.getItem('byi_intro_seen')
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+
+    if ((params.get('intro') === '1' || !introSeen) && !prefersReducedMotion) {
+      sessionStorage.setItem('byi_intro_seen', 'true')
+      return true
+    }
+    return false
+  })
+
   return (
-    <Routes>
-      <Route path="/" element={<HomePage />} />
-      <Route
-        path="/about"
-        element={
-          <Suspense fallback={<RouteFallback />}>
-            <AboutPage />
-          </Suspense>
-        }
-      />
-      <Route
-        path="/services"
-        element={
-          <Suspense fallback={<RouteFallback />}>
-            <ServicesPage />
-          </Suspense>
-        }
-      />
-      <Route
-        path="/industries"
-        element={
-          <Suspense fallback={<RouteFallback />}>
-            <IndustriesPage />
-          </Suspense>
-        }
-      />
-      <Route
-        path="/why-byi"
-        element={
-          <Suspense fallback={<RouteFallback />}>
-            <WhyByiPage />
-          </Suspense>
-        }
-      />
-      <Route
-        path="/projects"
-        element={
-          <Suspense fallback={<RouteFallback />}>
-            <ProjectsPage />
-          </Suspense>
-        }
-      />
-      <Route
-        path="/resources"
-        element={
-          <Suspense fallback={<RouteFallback />}>
-            <ResourcesPage />
-          </Suspense>
-        }
-      />
-      <Route
-        path="/contact"
-        element={
-          <Suspense fallback={<RouteFallback />}>
-            <ContactPage />
-          </Suspense>
-        }
-      />
-      <Route
-        path="/careers"
-        element={
-          <Suspense fallback={<RouteFallback />}>
-            <CareersPage />
-          </Suspense>
-        }
-      />
-      <Route
-        path="/blog"
-        element={
-          <Suspense fallback={<RouteFallback />}>
-            <BlogPage />
-          </Suspense>
-        }
-      />
-      <Route path="*" element={<HomePage />} />
-    </Routes>
+    <>
+      {showIntro && <IntroOverlay onComplete={() => setShowIntro(false)} />}
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route
+          path="/about"
+          element={
+            <Suspense fallback={<RouteFallback />}>
+              <AboutPage />
+            </Suspense>
+          }
+        />
+        <Route
+          path="/services"
+          element={
+            <Suspense fallback={<RouteFallback />}>
+              <ServicesPage />
+            </Suspense>
+          }
+        />
+        <Route
+          path="/industries"
+          element={
+            <Suspense fallback={<RouteFallback />}>
+              <IndustriesPage />
+            </Suspense>
+          }
+        />
+        <Route
+          path="/why-byi"
+          element={
+            <Suspense fallback={<RouteFallback />}>
+              <WhyByiPage />
+            </Suspense>
+          }
+        />
+        <Route
+          path="/projects"
+          element={
+            <Suspense fallback={<RouteFallback />}>
+              <ProjectsPage />
+            </Suspense>
+          }
+        />
+        <Route
+          path="/resources"
+          element={
+            <Suspense fallback={<RouteFallback />}>
+              <ResourcesPage />
+            </Suspense>
+          }
+        />
+        <Route
+          path="/contact"
+          element={
+            <Suspense fallback={<RouteFallback />}>
+              <ContactPage />
+            </Suspense>
+          }
+        />
+        <Route
+          path="/careers"
+          element={
+            <Suspense fallback={<RouteFallback />}>
+              <CareersPage />
+            </Suspense>
+          }
+        />
+        <Route
+          path="/blog"
+          element={
+            <Suspense fallback={<RouteFallback />}>
+              <BlogPage />
+            </Suspense>
+          }
+        />
+        <Route path="*" element={<HomePage />} />
+      </Routes>
+    </>
   )
 }
