@@ -49,6 +49,7 @@ export default function SiteLayout({ children }: { children: ReactNode }) {
       <SidebarNav />
       <main className="flex-1 lg:ml-64 bg-porcelain">
         {children}
+        <Footer />
       </main>
     </div>
   )
