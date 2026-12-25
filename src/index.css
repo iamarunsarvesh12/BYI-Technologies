@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  /* Neon Orbit — brand palette */
+  --color-orbit-aubergine: #21152B;
+  --color-acid-lime: #D7FF3F;
+  --color-ultraviolet: #8B5CF6;
+  --color-luminous-mint: #4DE1C1;
+  --color-porcelain: #F7F4EE;
+  --color-hyper-coral: #E95D8F;
+
+  /* Typography */
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply bg-porcelain font-sans text-orbit-aubergine antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+
+  a, button {
+    font: inherit;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-3 outline-ultraviolet;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

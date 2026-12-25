@@ -1,0 +1,112 @@
+import { lazy, Suspense } from 'react'
+import { Route, Routes } from 'react-router-dom'
+import SiteLayout from './components/layout/SiteLayout'
+import AboutSection from './components/sections/AboutSection'
+import CapabilitiesSection from './components/sections/CapabilitiesSection'
+import FinalCtaSection from './components/sections/FinalCtaSection'
+import Hero from './components/sections/Hero'
+import IndustriesSection from './components/sections/IndustriesSection'
+import ProcessSection from './components/sections/ProcessSection'
+import WhyByiSection from './components/sections/WhyByiSection'
+
+const AboutPage = lazy(() => import('./pages/AboutPage'))
+const ServicesPage = lazy(() => import('./pages/ServicesPage'))
+const IndustriesPage = lazy(() => import('./pages/IndustriesPage'))
+const WhyByiPage = lazy(() => import('./pages/WhyByiPage'))
+const ProjectsPage = lazy(() => import('./pages/ProjectsPage'))
+const ResourcesPage = lazy(() => import('./pages/ResourcesPage'))
+const ContactPage = lazy(() => import('./pages/ContactPage'))
+
+function HomePage() {
+  return (
+    <SiteLayout>
+      <Hero />
+      <AboutSection />
+      <CapabilitiesSection />
+      <IndustriesSection />
+      <ProcessSection />
+      <WhyByiSection />
+      <FinalCtaSection />
+    </SiteLayout>
+  )
+}
+
+function RouteFallback() {
+  return (
+    <div
+      role="status"
+      aria-label="Loading page"
+      className="flex min-h-screen items-center justify-center bg-orbit-aubergine text-porcelain"
+    >
+      <div className="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.24em] text-luminous-mint">
+        <span className="h-2 w-2 animate-pulse rounded-full bg-acid-lime" aria-hidden="true" />
+        BYI Technologies
+      </div>
+    </div>
+  )
+}
+
+export default function App() {
+  return (
+    <Routes>
+      <Route path="/" element={<HomePage />} />
+      <Route
+        path="/about"
+        element={
+          <Suspense fallback={<RouteFallback />}>
+            <AboutPage />
+          </Suspense>
+        }
+      />
+      <Route
+        path="/services"
+        element={
+          <Suspense fallback={<RouteFallback />}>
+            <ServicesPage />
+          </Suspense>
+        }
+      />
+      <Route
+        path="/industries"
+        element={
+          <Suspense fallback={<RouteFallback />}>
+            <IndustriesPage />
+          </Suspense>
+        }
+      />
+      <Route
+        path="/why-byi"
+        element={
+          <Suspense fallback={<RouteFallback />}>
+            <WhyByiPage />
+          </Suspense>
+        }
+      />
+      <Route
+        path="/projects"
+        element={
+          <Suspense fallback={<RouteFallback />}>
+            <ProjectsPage />
+          </Suspense>
+        }
+      />
+      <Route
+        path="/resources"
+        element={
+          <Suspense fallback={<RouteFallback />}>
+            <ResourcesPage />
+          </Suspense>
+        }
+      />
+      <Route
+        path="/contact"
+        element={
+          <Suspense fallback={<RouteFallback />}>
+            <ContactPage />
+          </Suspense>
+        }
+      />
+      <Route path="*" element={<HomePage />} />
+    </Routes>
+  )
+}
