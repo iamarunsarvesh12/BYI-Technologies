@@ -16,6 +16,8 @@ const WhyByiPage = lazy(() => import('./pages/WhyByiPage'))
 const ProjectsPage = lazy(() => import('./pages/ProjectsPage'))
 const ResourcesPage = lazy(() => import('./pages/ResourcesPage'))
 const ContactPage = lazy(() => import('./pages/ContactPage'))
+const CareersPage = lazy(() => import('./pages/CareersPage'))
+const BlogPage = lazy(() => import('./pages/BlogPage'))
 
 function HomePage() {
   return (
@@ -103,6 +105,22 @@ export default function App() {
         element={
           <Suspense fallback={<RouteFallback />}>
             <ContactPage />
+          </Suspense>
+        }
+      />
+      <Route
+        path="/careers"
+        element={
+          <Suspense fallback={<RouteFallback />}>
+            <CareersPage />
+          </Suspense>
+        }
+      />
+      <Route
+        path="/blog"
+        element={
+          <Suspense fallback={<RouteFallback />}>
+            <BlogPage />
           </Suspense>
         }
       />

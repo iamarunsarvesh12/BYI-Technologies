@@ -1,8 +1,7 @@
 import { useReducedMotion } from 'framer-motion'
 import { useEffect, type ReactNode } from 'react'
 import { useLocation } from 'react-router-dom'
-import Footer from './Footer'
-import Navbar from './Navbar'
+import SidebarNav from './SidebarNav'
 
 function ScrollManager() {
   const { pathname, hash } = useLocation()
@@ -27,7 +26,6 @@ function ScrollManager() {
           target.scrollIntoView({ behavior, block: 'start' })
           return
         }
-        // Lazy-loaded routes may not have mounted their anchors yet.
         if (attempts < 90) {
           attempts += 1
           frame = requestAnimationFrame(scrollToTarget)
@@ -46,11 +44,12 @@ function ScrollManager() {
 
 export default function SiteLayout({ children }: { children: ReactNode }) {
   return (
-    <>
+    <div className="flex min-h-screen">
       <ScrollManager />
-      <Navbar />
-      <main>{children}</main>
-      <Footer />
-    </>
+      <SidebarNav />
+      <main className="flex-1 lg:ml-64 bg-porcelain">
+        {children}
+      </main>
+    </div>
   )
 }
