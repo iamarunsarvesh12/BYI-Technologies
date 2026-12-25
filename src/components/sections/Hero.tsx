@@ -1,6 +1,6 @@
 import { motion, useReducedMotion, type Variants } from 'framer-motion'
 import { ArrowUpRight } from 'lucide-react'
-import OrbitSchematic from '../visuals/OrbitSchematic'
+import AutomotiveCadViewport from '../visuals/AutomotiveCadViewport/AutomotiveCadViewport'
 
 const capabilities = [
   'Integrated Mobility',
@@ -127,7 +127,7 @@ export default function Hero() {
             variants={item}
             className="relative mx-auto w-full max-w-[520px] lg:max-w-none"
           >
-            <OrbitSchematic />
+            <AutomotiveCadViewport />
             <div className="absolute -bottom-4 left-4 hidden items-center gap-2.5 rounded-full border border-orbit-aubergine/10 bg-porcelain px-4 py-2 text-[11px] font-bold uppercase tracking-[0.16em] text-orbit-aubergine shadow-lg sm:inline-flex">
               <span className="h-2 w-2 rounded-full bg-acid-lime ring-2 ring-orbit-aubergine/10" aria-hidden="true" />
               Precision In Motion

@@ -10,9 +10,10 @@
   --color-hyper-coral: #E95D8F;
 
   /* Typography */
-  --font-display: "Bricolage Grotesque", sans-serif;
+  --font-display: "Syne", sans-serif;
   --font-sans: "Plus Jakarta Sans", sans-serif;
   --font-mono: "JetBrains Mono", monospace;
+  --font-number: "Unbounded", sans-serif;
 
   --text-sm: 0.875rem;
   --text-base: 1rem;
@@ -38,8 +39,16 @@
     @apply bg-porcelain font-sans text-orbit-aubergine antialiased;
   }
 
-  h1, h2, h3, h4, h5, h6 {
+  h1, h2 {
     @apply font-display tracking-[-0.03em] leading-tight;
+  }
+  
+  h3, h4, h5, h6 {
+    @apply font-sans font-semibold;
+  }
+
+  .font-num {
+    @apply font-number uppercase;
   }
 
   .font-mono {

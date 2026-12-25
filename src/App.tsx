@@ -1,13 +1,13 @@
 import { lazy, Suspense, useState } from 'react'
 import { Route, Routes } from 'react-router-dom'
 import SiteLayout from './components/layout/SiteLayout'
-import EngineeringStrip from './components/sections/EngineeringStrip'
+import AboutSection from './components/sections/AboutSection'
 import CapabilitiesSection from './components/sections/CapabilitiesSection'
+import EngineeringStrip from './components/sections/EngineeringStrip'
 import FinalCtaSection from './components/sections/FinalCtaSection'
 import Hero from './components/sections/Hero'
 import IndustriesSection from './components/sections/IndustriesSection'
 import ProcessSection from './components/sections/ProcessSection'
-import WhyByiSection from './components/sections/WhyByiSection'
 import IntroOverlay from './components/intro/IntroOverlay'
 
 const AboutPage = lazy(() => import('./pages/AboutPage'))
@@ -23,13 +23,29 @@ const BlogPage = lazy(() => import('./pages/BlogPage'))
 function HomePage() {
   return (
     <SiteLayout>
-      <Hero />
-      <EngineeringStrip />
-      <CapabilitiesSection />
-      <IndustriesSection />
-      <ProcessSection />
-      <WhyByiSection />
-      <FinalCtaSection />
+      <section id="home" className="scroll-mt-24">
+        <Hero />
+        <EngineeringStrip />
+      </section>
+      <section id="about" className="scroll-mt-24">
+        <AboutSection />
+      </section>
+      <section id="services" className="scroll-mt-24">
+        <CapabilitiesSection />
+        <ProcessSection />
+      </section>
+      <section id="industries" className="scroll-mt-24">
+        <IndustriesSection />
+      </section>
+      <section id="careers" className="scroll-mt-24">
+        <div className="py-20 text-center text-orbit-aubergine font-display text-4xl">Careers Content</div>
+      </section>
+      <section id="blog" className="scroll-mt-24">
+        <div className="py-20 text-center text-orbit-aubergine font-display text-4xl">Blog Content</div>
+      </section>
+      <section id="contact" className="scroll-mt-24">
+        <FinalCtaSection />
+      </section>
     </SiteLayout>
   )
 }
@@ -67,78 +83,15 @@ export default function App() {
       {showIntro && <IntroOverlay onComplete={() => setShowIntro(false)} />}
       <Routes>
         <Route path="/" element={<HomePage />} />
-        <Route
-          path="/about"
-          element={
-            <Suspense fallback={<RouteFallback />}>
-              <AboutPage />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/services"
-          element={
-            <Suspense fallback={<RouteFallback />}>
-              <ServicesPage />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/industries"
-          element={
-            <Suspense fallback={<RouteFallback />}>
-              <IndustriesPage />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/why-byi"
-          element={
-            <Suspense fallback={<RouteFallback />}>
-              <WhyByiPage />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/projects"
-          element={
-            <Suspense fallback={<RouteFallback />}>
-              <ProjectsPage />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/resources"
-          element={
-            <Suspense fallback={<RouteFallback />}>
-              <ResourcesPage />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/contact"
-          element={
-            <Suspense fallback={<RouteFallback />}>
-              <ContactPage />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/careers"
-          element={
-            <Suspense fallback={<RouteFallback />}>
-              <CareersPage />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/blog"
-          element={
-            <Suspense fallback={<RouteFallback />}>
-              <BlogPage />
-            </Suspense>
-          }
-        />
+        <Route path="/about" element={<Suspense fallback={<RouteFallback />}><AboutPage /></Suspense>} />
+        <Route path="/services" element={<Suspense fallback={<RouteFallback />}><ServicesPage /></Suspense>} />
+        <Route path="/industries" element={<Suspense fallback={<RouteFallback />}><IndustriesPage /></Suspense>} />
+        <Route path="/why-byi" element={<Suspense fallback={<RouteFallback />}><WhyByiPage /></Suspense>} />
+        <Route path="/projects" element={<Suspense fallback={<RouteFallback />}><ProjectsPage /></Suspense>} />
+        <Route path="/resources" element={<Suspense fallback={<RouteFallback />}><ResourcesPage /></Suspense>} />
+        <Route path="/contact" element={<Suspense fallback={<RouteFallback />}><ContactPage /></Suspense>} />
+        <Route path="/careers" element={<Suspense fallback={<RouteFallback />}><CareersPage /></Suspense>} />
+        <Route path="/blog" element={<Suspense fallback={<RouteFallback />}><BlogPage /></Suspense>} />
         <Route path="*" element={<HomePage />} />
       </Routes>
     </>
