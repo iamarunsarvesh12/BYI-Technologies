@@ -2,6 +2,7 @@ import { useReducedMotion } from 'framer-motion'
 import { useEffect, type ReactNode } from 'react'
 import { useLocation } from 'react-router-dom'
 import SidebarNav from './SidebarNav'
+import Footer from './Footer'
 
 function ScrollManager() {
   const { pathname, hash } = useLocation()
