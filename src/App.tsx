@@ -1,7 +1,7 @@
 import { lazy, Suspense, useState } from 'react'
 import { Route, Routes } from 'react-router-dom'
 import SiteLayout from './components/layout/SiteLayout'
-import AboutSection from './components/sections/AboutSection'
+import EngineeringStrip from './components/sections/EngineeringStrip'
 import CapabilitiesSection from './components/sections/CapabilitiesSection'
 import FinalCtaSection from './components/sections/FinalCtaSection'
 import Hero from './components/sections/Hero'
@@ -24,7 +24,7 @@ function HomePage() {
   return (
     <SiteLayout>
       <Hero />
-      <AboutSection />
+      <EngineeringStrip />
       <CapabilitiesSection />
       <IndustriesSection />
       <ProcessSection />

@@ -69,24 +69,21 @@ export default function Hero() {
             <motion.h1
               variants={item}
               id="hero-heading"
-              className="mt-8 font-display text-[clamp(2.75rem,6.2vw,5.5rem)] font-bold leading-[0.98] tracking-[-0.045em] text-orbit-aubergine sm:mt-10"
+              className="mt-8 font-display text-[clamp(2.75rem,7vw,6rem)] font-bold leading-[1.05] tracking-[-0.03em] text-orbit-aubergine sm:mt-10"
             >
               Build{' '}
-              <span className="underline decoration-acid-lime decoration-[6px] underline-offset-[10px] sm:decoration-[9px] sm:underline-offset-[14px]">
-                Beyond
-              </span>
-              {' '}
+              <span className="text-ultraviolet">Beyond</span>
               <span className="block">
-                The Expected<span className="text-ultraviolet">.</span>
+                The Expected<span className="text-acid-lime">.</span>
               </span>
             </motion.h1>
 
             <motion.p
               variants={item}
-              className="mt-7 max-w-xl text-base leading-8 text-orbit-aubergine/70 sm:mt-8 sm:text-lg"
+              className="mt-7 max-w-xl text-lg leading-snug text-orbit-aubergine/80 sm:mt-8 sm:text-xl"
             >
-              Integrated mobility and product engineering solutions,
-              from concept to production.
+              High-precision mobility and product engineering platform for 
+              global OEMs and next-gen innovators.
             </motion.p>
 
             <motion.div variants={item} className="mt-9 flex flex-wrap items-center gap-5 sm:mt-10">
@@ -111,14 +108,14 @@ export default function Hero() {
             <motion.ul
               variants={item}
               aria-label="Core disciplines"
-              className="mt-14 grid w-full max-w-xl grid-cols-1 gap-4 border-t border-orbit-aubergine/15 pt-6 sm:grid-cols-3 sm:gap-6"
+              className="mt-14 grid w-full max-w-xl grid-cols-1 gap-4 border-t border-orbit-aubergine/15 pt-8 sm:grid-cols-3"
             >
               {capabilities.map((capability, index) => (
-                <li key={capability} className="flex items-start gap-3">
-                  <span className="font-display text-xs font-bold text-ultraviolet">
-                    {String(index + 1).padStart(2, '0')}
+                <li key={capability} className="flex flex-col gap-2">
+                  <span className="font-mono text-[10px] font-medium text-ultraviolet">
+                    {String(index + 1).padStart(2, '0')} //
                   </span>
-                  <span className="text-xs font-semibold uppercase tracking-[0.12em] text-orbit-aubergine/75">
+                  <span className="text-[11px] font-semibold uppercase tracking-[0.12em] text-orbit-aubergine/80">
                     {capability}
                   </span>
                 </li>
