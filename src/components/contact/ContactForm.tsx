@@ -16,6 +16,10 @@ export default function ContactForm() {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
+    if (!supabase) {
+        setError('Supabase is not configured.')
+        return
+    }
     setLoading(true)
     setError(null)
 

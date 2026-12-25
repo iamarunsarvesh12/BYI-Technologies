@@ -43,7 +43,7 @@ export default function SidebarNav() {
       </div>
 
       {/* Sidebar */}
-      <aside className={`fixed top-0 left-0 h-screen w-64 bg-orbit-aubergine text-porcelain p-6 flex flex-col transition-transform ${isOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'}`}>
+      <aside className={`fixed top-0 left-0 h-screen w-64 bg-orbit-aubergine text-porcelain p-6 flex flex-col z-50 transition-transform ${isOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'}`}>
         <Link to="/" className="font-display text-3xl font-bold mb-12">BYI.</Link>
         
         <nav className="flex-1 space-y-4">
