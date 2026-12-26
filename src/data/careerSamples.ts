@@ -1,0 +1,12 @@
+export const careerSamples = [
+  { id: '01', image: '/images/sample 1.jpeg', title: 'Pneumatic Press Assembly', tag: 'AUTOMATION', caption: 'Engineers at BYI design, validate, and build high-speed pneumatic presses, focusing on cycle time optimization and mechanical reliability.' },
+  { id: '02', image: '/images/sample 2.jpeg', title: 'Chassis Structural Analysis', tag: 'CAD DESIGN', caption: 'Deep dive into FEA and structural integrity, where our team ensures vehicle components meet rigorous safety and durability standards.' },
+  { id: '03', image: '/images/sample 3.jpeg', title: 'Robotic Cell Integration', tag: 'AUTOMATION', caption: 'Designing and deploying fully integrated robotic cells for assembly lines, streamlining complex manufacturing processes for precision output.' },
+  { id: '04', image: '/images/sample 4.jpeg', title: 'Custom Tooling Fixtures', tag: 'SPM', caption: 'Creating purpose-built jigs and fixtures to support seamless assembly workflows, reducing downtime and enhancing manufacturing throughput.' },
+  { id: '05', image: '/images/sample 5.jpeg', title: 'Aerodynamic Prototype', tag: 'PROTOTYPING', caption: 'Developing advanced aerodynamic surfaces through iterative CAD modeling and physical prototype verification for automotive excellence.' },
+  { id: '06', image: '/images/sample 6.jpeg', title: 'Precision Gear Drive', tag: 'SPM', caption: 'Engineering high-torque gear drive systems with absolute tolerances to drive efficiency in heavy-duty automated industrial equipment.' },
+  { id: '07', image: '/images/sample 7.jpeg', title: 'Component Detail Drafting', tag: '2D DRAFTING', caption: 'Translating complex 3D engineering concepts into meticulous 2D manufacturing drawings, ensuring absolute clarity for production teams.' },
+  { id: '08', image: '/images/sample 8.jpeg', title: 'Powertrain System Layout', tag: 'CAD DESIGN', caption: 'Designing optimized powertrain configurations, balancing component packaging, heat management, and performance for next-gen mobility.' },
+  { id: '09', image: '/images/sample 9.jpeg', title: 'Automation Control Logic', tag: 'AUTOMATION', caption: 'Validating control logic structures and physical actuation, where our engineers ensure seamless machine responses and safety protocols.' },
+  { id: '10', image: '/images/sample 10.jpeg', title: 'Full Build Verification', tag: 'PROTOTYPING', caption: 'Overseeing comprehensive build verification testing, capturing critical performance data to refine designs for full-scale serial manufacturing.' },
+]

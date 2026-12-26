@@ -9,6 +9,7 @@ import Hero from './components/sections/Hero'
 import IndustriesSection from './components/sections/IndustriesSection'
 import ProcessSection from './components/sections/ProcessSection'
 import IntroOverlay from './components/intro/IntroOverlay'
+import CareerGallery from './components/ui/CareerGallery'
 
 const AboutPage = lazy(() => import('./pages/AboutPage'))
 const ServicesPage = lazy(() => import('./pages/ServicesPage'))
@@ -37,8 +38,11 @@ function HomePage() {
       <section id="industries" className="scroll-mt-24">
         <IndustriesSection />
       </section>
-      <section id="careers" className="scroll-mt-24">
-        <div className="py-20 text-center text-orbit-aubergine font-display text-4xl">Careers Content</div>
+      <section id="careers" className="scroll-mt-24 py-24 sm:py-32 bg-porcelain">
+        <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-10">
+           <h2 className="font-display text-4xl font-bold text-orbit-aubergine mb-12">What You'll Engineer at BYI</h2>
+           <CareerGallery />
+        </div>
       </section>
       <section id="blog" className="scroll-mt-24">
         <div className="py-20 text-center text-orbit-aubergine font-display text-4xl">Blog Content</div>

@@ -3,6 +3,7 @@ import SiteLayout from '../components/layout/SiteLayout'
 import Reveal from '../components/ui/Reveal'
 import SectionHeading from '../components/ui/SectionHeading'
 import BrandCTA from '../components/ui/BrandCTA'
+import CareerGallery from '../components/ui/CareerGallery'
 
 const pageTitle = 'Careers | BYI Technologies'
 
@@ -22,6 +23,15 @@ export default function CareersPage() {
               title={<>Building the future <span className="text-ultraviolet">of engineering.</span></>}
               description="We look for disciplined engineers, designers and innovators who thrive at the intersection of creativity and technical rigor."
             />
+          </Reveal>
+        </div>
+      </section>
+
+      <section className="bg-porcelain py-24 sm:py-32">
+        <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-10">
+          <Reveal>
+            <h2 className="font-display text-3xl font-bold text-orbit-aubergine mb-12">What You'll Engineer at BYI</h2>
+            <CareerGallery />
           </Reveal>
         </div>
       </section>
