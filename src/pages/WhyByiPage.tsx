@@ -25,7 +25,7 @@ export default function WhyByiPage() {
               BYI Technologies delivers an integrated engineering workflow that turns ambitious concepts into reality, balancing creative styling with technical manufacturing feasibility.
             </p>
             <div className="mt-10">
-              <BrandCTA href="/#contact">Let's Talk Engineering</BrandCTA>
+              <BrandCTA>Let's Talk Engineering</BrandCTA>
             </div>
           </Reveal>
         </div>

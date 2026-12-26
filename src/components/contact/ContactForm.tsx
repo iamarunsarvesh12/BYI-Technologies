@@ -14,10 +14,23 @@ export default function ContactForm() {
   const [success, setSuccess] = useState(false)
   const [error, setError] = useState<string | null>(null)
 
+  const [honeypot, setHoneypot] = useState('')
+  const [lastSubmit, setLastSubmit] = useState(0)
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
+    
+    // Honeypot check
+    if (honeypot) return
+
+    // Cooldown check (5 seconds)
+    if (Date.now() - lastSubmit < 5000) {
+      setError('Please wait a moment before sending another enquiry.')
+      return
+    }
+
     if (!supabase) {
-        setError('Supabase is not configured.')
+        setError('Submission failed. Please try again shortly.')
         return
     }
     setLoading(true)
@@ -38,6 +51,7 @@ export default function ContactForm() {
       if (error) throw error
 
       setSuccess(true)
+      setLastSubmit(Date.now())
       setFormData({
         fullName: '',
         workEmail: '',
@@ -47,7 +61,8 @@ export default function ContactForm() {
         message: '',
       })
     } catch (err: any) {
-      setError(err.message || 'Failed to submit enquiry. Please try again.')
+      if (import.meta.env.DEV) console.error(err)
+      setError('Submission failed. Please try again shortly.')
     } finally {
       setLoading(false)
     }
@@ -70,6 +85,9 @@ export default function ContactForm() {
 
   return (
     <form onSubmit={handleSubmit} className="space-y-6">
+      <div className="hidden">
+        <input name="hp" value={honeypot} onChange={e => setHoneypot(e.target.value)} tabIndex={-1} autoComplete="off" />
+      </div>
       {error && <div className="text-red-500 text-sm">{error}</div>}
       <div>
         <label className="block text-sm font-bold text-orbit-aubergine">Full Name *</label>

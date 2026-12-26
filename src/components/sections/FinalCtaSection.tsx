@@ -1,7 +1,6 @@
 import { motion, useReducedMotion } from 'framer-motion'
 import { ArrowUpRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import { talkLink } from '../../config/site'
 import BrandCTA from '../ui/BrandCTA'
 import Reveal from '../ui/Reveal'
 
@@ -83,7 +82,7 @@ export default function FinalCtaSection({
             </Reveal>
 
             <Reveal delay={0.1} className="mt-10 flex flex-wrap items-center gap-6">
-              <BrandCTA href={talkLink.href}>Let&apos;s Talk</BrandCTA>
+              <BrandCTA>Let's Talk</BrandCTA>
               <Link
                 to={secondaryHref}
                 className="group inline-flex items-center gap-2 text-sm font-bold text-porcelain transition-colors hover:text-luminous-mint"

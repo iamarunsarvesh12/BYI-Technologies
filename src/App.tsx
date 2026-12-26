@@ -2,14 +2,14 @@ import { lazy, Suspense, useState } from 'react'
 import { Route, Routes } from 'react-router-dom'
 import SiteLayout from './components/layout/SiteLayout'
 import AboutSection from './components/sections/AboutSection'
-import CapabilitiesSection from './components/sections/CapabilitiesSection'
+import ServicesShowcase from './components/sections/ServicesShowcase'
 import EngineeringStrip from './components/sections/EngineeringStrip'
 import FinalCtaSection from './components/sections/FinalCtaSection'
 import Hero from './components/sections/Hero'
 import IndustriesSection from './components/sections/IndustriesSection'
-import ProcessSection from './components/sections/ProcessSection'
 import IntroOverlay from './components/intro/IntroOverlay'
 import CareerGallery from './components/ui/CareerGallery'
+import LetsTalkModal from './components/ui/LetsTalkModal'
 
 const AboutPage = lazy(() => import('./pages/AboutPage'))
 const ServicesPage = lazy(() => import('./pages/ServicesPage'))
@@ -32,8 +32,7 @@ function HomePage() {
         <AboutSection />
       </section>
       <section id="services" className="scroll-mt-24">
-        <CapabilitiesSection />
-        <ProcessSection />
+        <ServicesShowcase />
       </section>
       <section id="industries" className="scroll-mt-24">
         <IndustriesSection />
@@ -84,6 +83,7 @@ export default function App() {
 
   return (
     <>
+      <LetsTalkModal />
       {showIntro && <IntroOverlay onComplete={() => setShowIntro(false)} />}
       <Routes>
         <Route path="/" element={<HomePage />} />

@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion'
 import { useState, useEffect } from 'react'
+import { useLetsTalk } from '../../context/LetsTalkContext'
 import { Link } from 'react-router-dom'
 
 const navLinks = [
@@ -13,6 +14,7 @@ const navLinks = [
 ]
 
 export default function TopNav() {
+  const { openModal } = useLetsTalk()
   const [activeSection, setActiveSection] = useState('home')
 
   useEffect(() => {
@@ -68,7 +70,7 @@ export default function TopNav() {
             </button>
           ))}
         </nav>
-        <button className="rounded-full border border-[#D7FF3F] px-5 py-2 text-sm font-bold text-[#D7FF3F] transition hover:bg-[#D7FF3F] hover:text-[#21152B]">
+        <button onClick={openModal} className="rounded-full border border-[#D7FF3F] px-5 py-2 text-sm font-bold text-[#D7FF3F] transition hover:bg-[#D7FF3F] hover:text-[#21152B]">
           Let's Talk
         </button>
       </div>

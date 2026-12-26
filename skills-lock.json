@@ -1,5 +1,26 @@
 {
   "skills": {
+    "Animated Landing Page": {
+      "commit": "6e4a569c9ef24b47666edc88b6e0643b239a33eb",
+      "computedHash": "5fe64b21a572a3b5e35b52d35a9b85f8018b7bb9cf2f413de60dfd5b9261ef9b",
+      "skillPath": "animated-landing-page/SKILL.md",
+      "source": "anurag-panda-dev/opencode-skills",
+      "sourceType": "github"
+    },
+    "animate": {
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "computedHash": "5aaabe90aed10d2d3b0863e55aa97771454848e14ec9b6963923332facb06f5f",
+      "skillPath": "skills/animate/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "animation-vocabulary": {
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "computedHash": "739710f32d704ecacd7fa639ded7cdc725db290c4e9fcca60b7fc9d6e6cfdc5a",
+      "skillPath": "skills/animation-vocabulary/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
     "body-text-and-reading": {
       "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
       "computedHash": "1ba3e1bdd614e35225d404b83ee910d7b4176f33f5b9cabf2c73b8ebff63ef26",
@@ -35,11 +56,25 @@
       "source": "jpoindexter/typography-skills",
       "sourceType": "github"
     },
+    "frontend-design": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
     "hierarchy-and-scale": {
       "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
       "computedHash": "e7da52e29538272bf99894a7c42ead82abf9b975284dc0e3ca93226e8ddbe2ca",
       "skillPath": "skills/hierarchy-and-scale/SKILL.md",
       "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "interaction-design": {
+      "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "computedHash": "2f0c4351bcfb4b0d82edea9e01916d7388c9ac37ea5edb951b7c3a3afddf038c",
+      "skillPath": "plugins/ui-design/skills/interaction-design/SKILL.md",
+      "source": "wshobson/agents",
       "sourceType": "github"
     },
     "international-typography": {
@@ -145,6 +180,13 @@
       "computedHash": "ae15d6596138d27ef8a01ad839a84a614eff94f29f1c11c7d95a93ee0c51ef11",
       "skillPath": "skills/variable-fonts/SKILL.md",
       "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "web-design-guidelines": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "5994e4cfd86144903d2ba750f862b9e36af15e3297aac983679e347b99f6cb71",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "source": "vercel-labs/agent-skills",
       "sourceType": "github"
     }
   },
